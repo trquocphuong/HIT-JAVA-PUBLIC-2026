@@ -4,7 +4,7 @@ public class Main {
     public static void main(String[] args) {
         //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
         // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("than e vua trang lai vua tron , bay noi ba chim may nuoc non , ran nat mac dau tay ke nan , nhung em van giu tam long son");
+        System.out.printf("than e vua trang lai vua tron , \n bay noi ba chim may nuoc non ,\n ran nat mac dau tay ke nan ,\n nhung em van giu tam long son");
 
 
         }
