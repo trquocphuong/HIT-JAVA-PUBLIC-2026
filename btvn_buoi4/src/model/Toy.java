@@ -3,7 +3,7 @@ package model;
 public class Toy {
     private String id;
     private String name;
-    private double price;
+    private double price
     private int quantity;
     public Toy( String id , String name , double price, int quantity)
     {
